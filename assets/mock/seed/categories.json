@@ -1,0 +1,188 @@
+{
+  "65a1f0c2e4b0a1b2c3d4c001": {
+    "id": "65a1f0c2e4b0a1b2c3d4c001",
+    "name": "อาหารและเครื่องดื่ม",
+    "code": "C001",
+    "level": "CATEGORY_LEVEL_ONE",
+    "active": true,
+    "hasChildren": true
+  },
+  "65a1f0c2e4b0a1b2c3d4c002": {
+    "id": "65a1f0c2e4b0a1b2c3d4c002",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c001",
+    "name": "ผักและผลไม้",
+    "code": "C002",
+    "level": "CATEGORY_LEVEL_TWO",
+    "active": true,
+    "hasChildren": true
+  },
+  "65a1f0c2e4b0a1b2c3d4c003": {
+    "id": "65a1f0c2e4b0a1b2c3d4c003",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c002",
+    "name": "ผลไม้สด",
+    "code": "C003",
+    "level": "CATEGORY_LEVEL_THREE",
+    "active": true,
+    "hasChildren": false
+  },
+  "65a1f0c2e4b0a1b2c3d4c004": {
+    "id": "65a1f0c2e4b0a1b2c3d4c004",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c002",
+    "name": "ผลไม้แปรรูป",
+    "code": "C004",
+    "level": "CATEGORY_LEVEL_THREE",
+    "active": true,
+    "hasChildren": false
+  },
+  "65a1f0c2e4b0a1b2c3d4c005": {
+    "id": "65a1f0c2e4b0a1b2c3d4c005",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c001",
+    "name": "ขนมและของว่าง",
+    "code": "C005",
+    "level": "CATEGORY_LEVEL_TWO",
+    "active": true,
+    "hasChildren": true
+  },
+  "65a1f0c2e4b0a1b2c3d4c006": {
+    "id": "65a1f0c2e4b0a1b2c3d4c006",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c005",
+    "name": "ขนมไทย",
+    "code": "C006",
+    "level": "CATEGORY_LEVEL_THREE",
+    "active": true,
+    "hasChildren": false
+  },
+  "65a1f0c2e4b0a1b2c3d4c007": {
+    "id": "65a1f0c2e4b0a1b2c3d4c007",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c005",
+    "name": "ขนมขบเคี้ยว",
+    "code": "C007",
+    "level": "CATEGORY_LEVEL_THREE",
+    "active": true,
+    "hasChildren": false
+  },
+  "65a1f0c2e4b0a1b2c3d4c008": {
+    "id": "65a1f0c2e4b0a1b2c3d4c008",
+    "name": "สุขภาพและความงาม",
+    "code": "C008",
+    "level": "CATEGORY_LEVEL_ONE",
+    "active": true,
+    "hasChildren": true
+  },
+  "65a1f0c2e4b0a1b2c3d4c009": {
+    "id": "65a1f0c2e4b0a1b2c3d4c009",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c008",
+    "name": "ดูแลผิว",
+    "code": "C009",
+    "level": "CATEGORY_LEVEL_TWO",
+    "active": true,
+    "hasChildren": true
+  },
+  "65a1f0c2e4b0a1b2c3d4c00a": {
+    "id": "65a1f0c2e4b0a1b2c3d4c00a",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c009",
+    "name": "ครีมบำรุงผิว",
+    "code": "C010",
+    "level": "CATEGORY_LEVEL_THREE",
+    "active": true,
+    "hasChildren": false
+  },
+  "65a1f0c2e4b0a1b2c3d4c00b": {
+    "id": "65a1f0c2e4b0a1b2c3d4c00b",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c009",
+    "name": "สบู่",
+    "code": "C011",
+    "level": "CATEGORY_LEVEL_THREE",
+    "active": true,
+    "hasChildren": false
+  },
+  "65a1f0c2e4b0a1b2c3d4c00c": {
+    "id": "65a1f0c2e4b0a1b2c3d4c00c",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c008",
+    "name": "สมุนไพร",
+    "code": "C012",
+    "level": "CATEGORY_LEVEL_TWO",
+    "active": true,
+    "hasChildren": true
+  },
+  "65a1f0c2e4b0a1b2c3d4c00d": {
+    "id": "65a1f0c2e4b0a1b2c3d4c00d",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c00c",
+    "name": "ยาดม ยาหม่อง",
+    "code": "C013",
+    "level": "CATEGORY_LEVEL_THREE",
+    "active": true,
+    "hasChildren": false
+  },
+  "65a1f0c2e4b0a1b2c3d4c00e": {
+    "id": "65a1f0c2e4b0a1b2c3d4c00e",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c00c",
+    "name": "ชาสมุนไพร",
+    "code": "C014",
+    "level": "CATEGORY_LEVEL_THREE",
+    "active": true,
+    "hasChildren": false
+  },
+  "65a1f0c2e4b0a1b2c3d4c00f": {
+    "id": "65a1f0c2e4b0a1b2c3d4c00f",
+    "name": "บ้านและของใช้",
+    "code": "C015",
+    "level": "CATEGORY_LEVEL_ONE",
+    "active": true,
+    "hasChildren": true
+  },
+  "65a1f0c2e4b0a1b2c3d4c010": {
+    "id": "65a1f0c2e4b0a1b2c3d4c010",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c00f",
+    "name": "ของตกแต่งบ้าน",
+    "code": "C016",
+    "level": "CATEGORY_LEVEL_TWO",
+    "active": true,
+    "hasChildren": true
+  },
+  "65a1f0c2e4b0a1b2c3d4c011": {
+    "id": "65a1f0c2e4b0a1b2c3d4c011",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c010",
+    "name": "งานจักสาน",
+    "code": "C017",
+    "level": "CATEGORY_LEVEL_THREE",
+    "active": true,
+    "hasChildren": false
+  },
+  "65a1f0c2e4b0a1b2c3d4c012": {
+    "id": "65a1f0c2e4b0a1b2c3d4c012",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c010",
+    "name": "เซรามิก",
+    "code": "C018",
+    "level": "CATEGORY_LEVEL_THREE",
+    "active": true,
+    "hasChildren": false
+  },
+  "65a1f0c2e4b0a1b2c3d4c013": {
+    "id": "65a1f0c2e4b0a1b2c3d4c013",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c00f",
+    "name": "เครื่องครัว",
+    "code": "C019",
+    "level": "CATEGORY_LEVEL_TWO",
+    "active": true,
+    "hasChildren": true
+  },
+  "65a1f0c2e4b0a1b2c3d4c014": {
+    "id": "65a1f0c2e4b0a1b2c3d4c014",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c013",
+    "name": "ภาชนะ",
+    "code": "C020",
+    "level": "CATEGORY_LEVEL_THREE",
+    "active": true,
+    "hasChildren": false
+  },
+  "65a1f0c2e4b0a1b2c3d4c015": {
+    "id": "65a1f0c2e4b0a1b2c3d4c015",
+    "parentId": "65a1f0c2e4b0a1b2c3d4c013",
+    "name": "อุปกรณ์ทำอาหาร",
+    "code": "C021",
+    "level": "CATEGORY_LEVEL_THREE",
+    "active": true,
+    "hasChildren": false
+  }
+}

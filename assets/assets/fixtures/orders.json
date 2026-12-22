@@ -1,0 +1,66 @@
+{
+  "status": { "code": 0, "description": "" },
+  "pagination": { "total": 6 },
+  "data": [
+    {
+      "id": "ord-9001",
+      "orderNo": "THM2606070001",
+      "seq": 1,
+      "status": "ORDER_STATUS_PAID",
+      "totalPrice": "890.00",
+      "createdAt": "2026-06-07T02:15:00Z",
+      "customer": { "username": "ลูกค้า A", "isKyc": true },
+      "shippingProviderName": "Thaimart Express"
+    },
+    {
+      "id": "ord-9002",
+      "orderNo": "THM2606070002",
+      "seq": 2,
+      "status": "ORDER_STATUS_PREPARING",
+      "totalPrice": "1250.00",
+      "createdAt": "2026-06-07T01:40:00Z",
+      "customer": { "username": "ลูกค้า B", "isKyc": true },
+      "shippingProviderName": "Flash Express"
+    },
+    {
+      "id": "ord-9003",
+      "orderNo": "THM2606060011",
+      "seq": 3,
+      "status": "ORDER_STATUS_SHIPPED",
+      "totalPrice": "430.00",
+      "createdAt": "2026-06-06T09:05:00Z",
+      "customer": { "username": "ลูกค้า C", "isKyc": false },
+      "shippingProviderName": "Kerry Express"
+    },
+    {
+      "id": "ord-9004",
+      "orderNo": "THM2606050007",
+      "seq": 4,
+      "status": "ORDER_STATUS_COMPLETED",
+      "totalPrice": "2090.00",
+      "createdAt": "2026-06-05T14:20:00Z",
+      "customer": { "username": "ลูกค้า D", "isKyc": true },
+      "shippingProviderName": "Thaimart Express"
+    },
+    {
+      "id": "ord-9005",
+      "orderNo": "THM2606040003",
+      "seq": 5,
+      "status": "ORDER_STATUS_CANCELLED",
+      "totalPrice": "560.00",
+      "createdAt": "2026-06-04T18:30:00Z",
+      "customer": { "username": "ลูกค้า E", "isKyc": true },
+      "shippingProviderName": "Flash Express"
+    },
+    {
+      "id": "ord-9006",
+      "orderNo": "THM2606030009",
+      "seq": 6,
+      "status": "ORDER_STATUS_PREPARING",
+      "totalPrice": "315.00",
+      "createdAt": "2026-06-03T11:00:00Z",
+      "customer": { "username": "ลูกค้า F", "isKyc": true },
+      "shippingProviderName": "Kerry Express"
+    }
+  ]
+}

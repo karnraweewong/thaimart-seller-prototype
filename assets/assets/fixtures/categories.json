@@ -1,0 +1,56 @@
+{
+  "status": { "code": 0, "description": "" },
+  "data": [
+    {
+      "id": "cat-1",
+      "code": "FOOD",
+      "name": "อาหารและเครื่องดื่ม",
+      "level": "CATEGORY_LEVEL_1",
+      "parentId": "",
+      "hasChildren": true,
+      "requiredCompliances": [],
+      "optionalCompliances": [],
+      "logoUrl": ""
+    },
+    {
+      "id": "cat-2",
+      "code": "DRIED_FOOD",
+      "name": "อาหารแห้ง",
+      "level": "CATEGORY_LEVEL_2",
+      "parentId": "cat-1",
+      "hasChildren": true,
+      "requiredCompliances": [
+        {
+          "code": "FDA",
+          "label": "เลขที่ อย.",
+          "inputType": "COMPLIANCE_INPUT_TYPE_TEXT"
+        }
+      ],
+      "optionalCompliances": [],
+      "logoUrl": ""
+    },
+    {
+      "id": "cat-3",
+      "code": "RICE",
+      "name": "ข้าวสาร",
+      "level": "CATEGORY_LEVEL_3",
+      "parentId": "cat-2",
+      "hasChildren": false,
+      "requiredCompliances": [
+        {
+          "code": "FDA_CERT",
+          "label": "ใบรับรอง อย.",
+          "inputType": "COMPLIANCE_INPUT_TYPE_FILE"
+        }
+      ],
+      "optionalCompliances": [
+        {
+          "code": "ORGANIC",
+          "label": "ใบรับรองออร์แกนิก",
+          "inputType": "COMPLIANCE_INPUT_TYPE_FILE"
+        }
+      ],
+      "logoUrl": ""
+    }
+  ]
+}

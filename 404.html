@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Thaimart Seller prototype</title>
+  <script>
+    // GitHub Pages serves this for any path with no file. The app routes on the
+    // hash, so a link that lost its "#" (chat apps turn it into %23, or people
+    // type /seller-center) lands here: send it back to the app with the hash.
+    (function () {
+      var base = '/thaimart-seller-prototype/';
+      var path = decodeURIComponent(location.pathname).replace(base, '/');
+      // The query stays with the route, as the app reads it: #/products?reset=1.
+      location.replace(base + (path.indexOf('#') >= 0 ? path.slice(1) : '#' + path) + location.search);
+    })();
+  </script>
+</head>
+<body>
+  <p>กำลังเปิดหน้า… ถ้าไม่ไปเอง <a href="/thaimart-seller-prototype/">กดที่นี่</a></p>
+</body>
+</html>

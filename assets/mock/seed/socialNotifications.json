@@ -1,0 +1,131 @@
+{
+  "sn-01": {
+    "shopId": "diamond-grains",
+    "kind": "like",
+    "minutesAgo": 6,
+    "isRead": false,
+    "actorName": "สมใจ ใจดี",
+    "actorUsername": "somjai.j",
+    "othersCount": 23,
+    "postId": "post-4"
+  },
+  "sn-02": {
+    "shopId": "diamond-grains",
+    "kind": "comment",
+    "minutesAgo": 18,
+    "isRead": false,
+    "actorName": "กมลวรรณ ศรีสุข",
+    "actorUsername": "kamonwan.s",
+    "text": "ข้าวหอมมากค่ะ สั่งรอบสองแล้ว 😊",
+    "postId": "post-4"
+  },
+  "sn-03": {
+    "shopId": "diamond-grains",
+    "kind": "reply",
+    "minutesAgo": 40,
+    "isRead": false,
+    "actorName": "ณัฐธิดา บุญมา",
+    "actorUsername": "nattida.b",
+    "text": "ขอบคุณค่ะ เดี๋ยวสั่งเพิ่มอีก 2 ถุงเลย",
+    "postId": "post-7"
+  },
+  "sn-04": {
+    "shopId": "diamond-grains",
+    "kind": "productTag",
+    "minutesAgo": 75,
+    "isRead": false,
+    "actorName": "ภูริ ชัยมงคล",
+    "actorUsername": "phuri.c",
+    "post": {
+      "text": "รีวิวข้าวหอมมะลิจาก @store.diamond.grains หุงแล้วนุ่ม หอมทั้งบ้าน ให้ 5 ดาวเลย ⭐️⭐️⭐️⭐️⭐️",
+      "imageUrl": "https://images.unsplash.com/photo-1686820740687-426a7b9b2043?w=800&q=80&fit=crop",
+      "productName": "ข้าวหอมมะลิใหม่ 5 กก.",
+      "productPrice": "289",
+      "likeCount": 48,
+      "commentCount": 6
+    }
+  },
+  "sn-05": {
+    "shopId": "diamond-grains",
+    "kind": "reelViews",
+    "minutesAgo": 120,
+    "isRead": false,
+    "count": 10000,
+    "postId": "post-6"
+  },
+  "sn-06": {
+    "shopId": "diamond-grains",
+    "kind": "follow",
+    "minutesAgo": 180,
+    "isRead": true,
+    "actorName": "ธนพล รุ่งเรือง",
+    "actorUsername": "thanapon.r",
+    "othersCount": 4
+  },
+  "sn-07": {
+    "shopId": "diamond-grains",
+    "kind": "mention",
+    "minutesAgo": 240,
+    "isRead": true,
+    "actorName": "Aurora’s Potion",
+    "actorUsername": "store.aurora.potion",
+    "actorImageUrl": "assets/mock/assets/shop-auroras-potion.jpg",
+    "actorIsShop": true,
+    "post": {
+      "text": "เซ็ตของขวัญปีใหม่ น้ำหอมกลิ่นข้าวหอม คู่กับข้าวหอมมะลิจาก @store.diamond.grains 🎁",
+      "imageUrl": "assets/mock/assets/shop-auroras-potion.jpg",
+      "likeCount": 312,
+      "commentCount": 27,
+      "shareCount": 14
+    }
+  },
+  "sn-08": {
+    "shopId": "diamond-grains",
+    "kind": "commentLike",
+    "minutesAgo": 1200,
+    "isRead": true,
+    "actorName": "ปิยะนุช แก้วมณี",
+    "actorUsername": "piyanuch.k",
+    "text": "ส่งฟรีทั่วประเทศนะคะ",
+    "postId": "post-8"
+  },
+  "sn-09": {
+    "shopId": "diamond-grains",
+    "kind": "share",
+    "minutesAgo": 1560,
+    "isRead": true,
+    "actorName": "วรเมธ ทองคำ",
+    "actorUsername": "woramet.t",
+    "othersCount": 2,
+    "postId": "post-5"
+  },
+  "sn-10": {
+    "shopId": "diamond-grains",
+    "kind": "mentionInComment",
+    "minutesAgo": 1800,
+    "isRead": true,
+    "actorName": "อรอุมา พรหมวงศ์",
+    "actorUsername": "onuma.p",
+    "text": "ใครหาข้าวหอมดีๆ ลองร้าน @store.diamond.grains นะ",
+    "post": {
+      "text": "หาร้านข้าวหอมมะลิอร่อยๆ แนะนำหน่อยค่ะ 🍚",
+      "imageUrl": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=800&q=80&fit=crop",
+      "likeCount": 15,
+      "commentCount": 9
+    }
+  },
+  "sn-11": {
+    "shopId": "diamond-grains",
+    "kind": "followerMilestone",
+    "minutesAgo": 3000,
+    "isRead": true,
+    "count": 10
+  },
+  "sn-12": {
+    "shopId": "diamond-grains",
+    "kind": "postHidden",
+    "minutesAgo": 4500,
+    "isRead": true,
+    "postId": "post-3"
+  }
+}

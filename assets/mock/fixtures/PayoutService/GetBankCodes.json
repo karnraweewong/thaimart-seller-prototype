@@ -1,0 +1,11 @@
+{
+  "data": [
+    { "bankCode": "002", "bankName": "ธนาคารกรุงเทพ", "bankNameEn": "Bangkok Bank", "bankDisplayName": "กรุงเทพ" },
+    { "bankCode": "004", "bankName": "ธนาคารกสิกรไทย", "bankNameEn": "Kasikornbank", "bankDisplayName": "กสิกรไทย" },
+    { "bankCode": "006", "bankName": "ธนาคารกรุงไทย", "bankNameEn": "Krungthai Bank", "bankDisplayName": "กรุงไทย" },
+    { "bankCode": "011", "bankName": "ธนาคารทหารไทยธนชาต", "bankNameEn": "TMBThanachart Bank", "bankDisplayName": "ทีทีบี" },
+    { "bankCode": "014", "bankName": "ธนาคารไทยพาณิชย์", "bankNameEn": "Siam Commercial Bank", "bankDisplayName": "ไทยพาณิชย์" },
+    { "bankCode": "025", "bankName": "ธนาคารกรุงศรีอยุธยา", "bankNameEn": "Bank of Ayudhya", "bankDisplayName": "กรุงศรี" },
+    { "bankCode": "030", "bankName": "ธนาคารออมสิน", "bankNameEn": "Government Savings Bank", "bankDisplayName": "ออมสิน" }
+  ]
+}

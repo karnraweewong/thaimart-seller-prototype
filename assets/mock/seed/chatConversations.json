@@ -1,0 +1,317 @@
+{
+  "65a1f0c2e4b0a1b2c3d44001": {
+    "conversation": {
+      "id": "65a1f0c2e4b0a1b2c3d44001",
+      "conversationId": "65a1f0c2e4b0a1b2c3d44001",
+      "owner": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e600"
+      },
+      "target": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43001"
+      },
+      "lastMessage": {
+        "messageId": "65a1f0c2e4b0a1b2c3d45001",
+        "sender": {
+          "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+          "id": "65a1f0c2e4b0a1b2c3d43001"
+        },
+        "receiver": {
+          "type": "CHAT_ACTOR_TYPE_SHOP",
+          "id": "65a1f0c2e4b0a1b2c3d4e600"
+        },
+        "type": "CHAT_MESSAGE_TYPE_TEXT",
+        "payload": "ทุเรียนยังมีของไหมคะ ขอ 2 ลูกค่ะ",
+        "sentAt": "2026-10-26T08:12:00Z"
+      },
+      "unreadCount": "1",
+      "createdAt": "2026-10-26T08:12:00Z",
+      "updatedAt": "2026-10-26T08:12:00Z"
+    },
+    "ownerProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e600"
+      },
+      "displayName": "บ้านผลไม้สมศรี"
+    },
+    "targetProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43001"
+      },
+      "displayName": "นภา ศรีสุข"
+    }
+  },
+  "65a1f0c2e4b0a1b2c3d44002": {
+    "conversation": {
+      "id": "65a1f0c2e4b0a1b2c3d44002",
+      "conversationId": "65a1f0c2e4b0a1b2c3d44002",
+      "owner": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e600"
+      },
+      "target": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43002"
+      },
+      "lastMessage": {
+        "messageId": "65a1f0c2e4b0a1b2c3d45002",
+        "sender": {
+          "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+          "id": "65a1f0c2e4b0a1b2c3d43002"
+        },
+        "receiver": {
+          "type": "CHAT_ACTOR_TYPE_SHOP",
+          "id": "65a1f0c2e4b0a1b2c3d4e600"
+        },
+        "type": "CHAT_MESSAGE_TYPE_TEXT",
+        "payload": "ได้รับของแล้วครับ มังคุดหวานมาก",
+        "sentAt": "2026-10-26T06:40:00Z"
+      },
+      "unreadCount": "1",
+      "createdAt": "2026-10-26T06:40:00Z",
+      "updatedAt": "2026-10-26T06:40:00Z"
+    },
+    "ownerProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e600"
+      },
+      "displayName": "บ้านผลไม้สมศรี"
+    },
+    "targetProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43002"
+      },
+      "displayName": "ธนพล วงศ์ใหญ่"
+    }
+  },
+  "65a1f0c2e4b0a1b2c3d44003": {
+    "conversation": {
+      "id": "65a1f0c2e4b0a1b2c3d44003",
+      "conversationId": "65a1f0c2e4b0a1b2c3d44003",
+      "owner": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e600"
+      },
+      "target": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43003"
+      },
+      "lastMessage": {
+        "messageId": "65a1f0c2e4b0a1b2c3d45003",
+        "sender": {
+          "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+          "id": "65a1f0c2e4b0a1b2c3d43003"
+        },
+        "receiver": {
+          "type": "CHAT_ACTOR_TYPE_SHOP",
+          "id": "65a1f0c2e4b0a1b2c3d4e600"
+        },
+        "type": "CHAT_MESSAGE_TYPE_TEXT",
+        "payload": "ส่งวันไหนครับ",
+        "sentAt": "2026-10-25T14:05:00Z"
+      },
+      "unreadCount": "0",
+      "createdAt": "2026-10-25T14:05:00Z",
+      "updatedAt": "2026-10-25T14:05:00Z"
+    },
+    "ownerProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e600"
+      },
+      "displayName": "บ้านผลไม้สมศรี"
+    },
+    "targetProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43003"
+      },
+      "displayName": "ปิยะ แก้วมณี"
+    }
+  },
+  "65a1f0c2e4b0a1b2c3d44801": {
+    "conversation": {
+      "id": "65a1f0c2e4b0a1b2c3d44801",
+      "conversationId": "65a1f0c2e4b0a1b2c3d44801",
+      "owner": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e800"
+      },
+      "target": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43801"
+      },
+      "lastMessage": {
+        "messageId": "65a1f0c2e4b0a1b2c3d45801",
+        "sender": {
+          "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+          "id": "65a1f0c2e4b0a1b2c3d43801"
+        },
+        "receiver": {
+          "type": "CHAT_ACTOR_TYPE_SHOP",
+          "id": "65a1f0c2e4b0a1b2c3d4e800"
+        },
+        "type": "CHAT_MESSAGE_TYPE_TEXT",
+        "payload": "กระถางสีเขียวมีไหมคะ",
+        "sentAt": "2026-10-26T03:00:00Z"
+      },
+      "unreadCount": "1",
+      "createdAt": "2026-10-26T03:00:00Z",
+      "updatedAt": "2026-10-26T03:00:00Z"
+    },
+    "ownerProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e800"
+      },
+      "displayName": "สวนต้นไม้ใบเขียว"
+    },
+    "targetProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43801"
+      },
+      "displayName": "มาลี ใจดี"
+    }
+  },
+  "65a1f0c2e4b0a1b2c3d44701": {
+    "conversation": {
+      "id": "65a1f0c2e4b0a1b2c3d44701",
+      "conversationId": "65a1f0c2e4b0a1b2c3d44701",
+      "owner": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e700"
+      },
+      "target": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43701"
+      },
+      "lastMessage": {
+        "messageId": "65a1f0c2e4b0a1b2c3d45701",
+        "sender": {
+          "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+          "id": "65a1f0c2e4b0a1b2c3d43701"
+        },
+        "receiver": {
+          "type": "CHAT_ACTOR_TYPE_SHOP",
+          "id": "65a1f0c2e4b0a1b2c3d4e700"
+        },
+        "type": "CHAT_MESSAGE_TYPE_TEXT",
+        "payload": "ขนมชั้นส่งต่างจังหวัดได้ไหมครับ",
+        "sentAt": "2026-10-26T03:00:00Z"
+      },
+      "unreadCount": "2",
+      "createdAt": "2026-10-26T03:00:00Z",
+      "updatedAt": "2026-10-26T03:00:00Z"
+    },
+    "ownerProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e700"
+      },
+      "displayName": "ร้านขนมบ้านป้าแดง"
+    },
+    "targetProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43701"
+      },
+      "displayName": "สมชาย รักไทย"
+    }
+  },
+  "65a1f0c2e4b0a1b2c3d44702": {
+    "conversation": {
+      "id": "65a1f0c2e4b0a1b2c3d44702",
+      "conversationId": "65a1f0c2e4b0a1b2c3d44702",
+      "owner": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e700"
+      },
+      "target": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43702"
+      },
+      "lastMessage": {
+        "messageId": "65a1f0c2e4b0a1b2c3d45702",
+        "sender": {
+          "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+          "id": "65a1f0c2e4b0a1b2c3d43702"
+        },
+        "receiver": {
+          "type": "CHAT_ACTOR_TYPE_SHOP",
+          "id": "65a1f0c2e4b0a1b2c3d4e700"
+        },
+        "type": "CHAT_MESSAGE_TYPE_TEXT",
+        "payload": "ขอบคุณค่ะ ได้รับของแล้ว",
+        "sentAt": "2026-10-25T04:00:00Z"
+      },
+      "unreadCount": "0",
+      "createdAt": "2026-10-25T04:00:00Z",
+      "updatedAt": "2026-10-25T04:00:00Z"
+    },
+    "ownerProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e700"
+      },
+      "displayName": "ร้านขนมบ้านป้าแดง"
+    },
+    "targetProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43702"
+      },
+      "displayName": "อรุณี ทองดี"
+    }
+  },
+  "65a1f0c2e4b0a1b2c3d44901": {
+    "conversation": {
+      "id": "65a1f0c2e4b0a1b2c3d44901",
+      "conversationId": "65a1f0c2e4b0a1b2c3d44901",
+      "owner": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e900"
+      },
+      "target": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43901"
+      },
+      "lastMessage": {
+        "messageId": "65a1f0c2e4b0a1b2c3d45901",
+        "sender": {
+          "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+          "id": "65a1f0c2e4b0a1b2c3d43901"
+        },
+        "receiver": {
+          "type": "CHAT_ACTOR_TYPE_SHOP",
+          "id": "65a1f0c2e4b0a1b2c3d4e900"
+        },
+        "type": "CHAT_MESSAGE_TYPE_TEXT",
+        "payload": "น้ำพริกเผ็ดมากไหมครับ",
+        "sentAt": "2026-10-26T03:00:00Z"
+      },
+      "unreadCount": "1",
+      "createdAt": "2026-10-26T03:00:00Z",
+      "updatedAt": "2026-10-26T03:00:00Z"
+    },
+    "ownerProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_SHOP",
+        "id": "65a1f0c2e4b0a1b2c3d4e900"
+      },
+      "displayName": "ครัวคุณต้อม"
+    },
+    "targetProfile": {
+      "actor": {
+        "type": "CHAT_ACTOR_TYPE_CUSTOMER",
+        "id": "65a1f0c2e4b0a1b2c3d43901"
+      },
+      "displayName": "วิชัย สุขสันต์"
+    }
+  }
+}

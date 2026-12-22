@@ -1,0 +1,192 @@
+{
+    "displayName": "滤镜",
+    "displayNameEn": "Filters",
+    "downloadPath": "light_material/lut/",
+    "propertyList": [
+        {
+            "displayName": "无",
+            "displayNameEn": "None",
+            "icon": "beauty_panel/panel_icon/beauty/none.png"
+        },
+        {
+            "displayName": "自然",
+            "displayNameEn": "Natural",
+            "icon": "beauty_panel/panel_icon/lut_icon/ziran_lf_te.png",
+            "resourceUri": "light_material/lut/ziran_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "白茶-2",
+            "displayNameEn": "White Tea-2",
+            "icon": "beauty_panel/panel_icon/lut_icon/baicha2_lf.png",
+            "resourceUri": "light_material/lut/baicha2_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "白嫩",
+            "displayNameEn": "Fair",
+            "icon": "beauty_panel/panel_icon/lut_icon/bainen_lf.png",
+            "resourceUri": "light_material/lut/bainen_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "初吻",
+            "displayNameEn": "First Kiss",
+            "icon": "beauty_panel/panel_icon/lut_icon/chuwen_lf.png",
+            "resourceUri": "light_material/lut/chuwen_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "淡奶",
+            "displayNameEn": "Milky",
+            "icon": "beauty_panel/panel_icon/lut_icon/dannai_lf.png",
+            "resourceUri": "light_material/lut/dannai_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "冬日",
+            "displayNameEn": "Winter",
+            "icon": "beauty_panel/panel_icon/lut_icon/dongri_lf.png",
+            "resourceUri": "light_material/lut/dongri_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "渐暖",
+            "displayNameEn": "Warm",
+            "icon": "beauty_panel/panel_icon/lut_icon/jiannuan_lf.png",
+            "resourceUri": "light_material/lut/jiannuan_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "清新",
+            "displayNameEn": "Refreshing",
+            "icon": "beauty_panel/panel_icon/lut_icon/moren_lf_te.png",
+            "resourceUri": "light_material/lut/moren_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "清透",
+            "displayNameEn": "Clear",
+            "icon": "beauty_panel/panel_icon/lut_icon/qingtou_lf.png",
+            "resourceUri": "light_material/lut/qingtou_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "微风",
+            "displayNameEn": "Breeze",
+            "icon": "beauty_panel/panel_icon/lut_icon/weifeng_lf.png",
+            "resourceUri": "light_material/lut/weifeng_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "雪顶",
+            "displayNameEn": "Snow Top",
+            "icon": "beauty_panel/panel_icon/lut_icon/xueding_lf.png",
+            "resourceUri": "light_material/lut/xueding_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "冲浪",
+            "displayNameEn": "Surfing",
+            "icon": "beauty_panel/panel_icon/lut_icon/chonglang_lf.png",
+            "resourceUri": "light_material/lut/chonglang_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "甜美",
+            "displayNameEn": "Sweet",
+            "icon": "beauty_panel/panel_icon/lut_icon/tianmei_lf.png",
+            "resourceUri": "light_material/lut/tianmei_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "奶酪",
+            "displayNameEn": "Cheese",
+            "icon": "beauty_panel/panel_icon/lut_icon/nailao_lf.png",
+            "resourceUri": "light_material/lut/nailao_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "慕斯",
+            "displayNameEn": "Mousse",
+            "icon": "beauty_panel/panel_icon/lut_icon/musi_lf.png",
+            "resourceUri": "light_material/lut/musi_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "奶咖",
+            "displayNameEn": "Milk Coffee",
+            "icon": "beauty_panel/panel_icon/lut_icon/naika_lf.png",
+            "resourceUri": "light_material/lut/naika_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "咖啡",
+            "displayNameEn": "Coffee",
+            "icon": "beauty_panel/panel_icon/lut_icon/fafei_lf.png",
+            "resourceUri": "light_material/lut/fafei_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "烛光",
+            "displayNameEn": "Candle Light",
+            "icon": "beauty_panel/panel_icon/lut_icon/zhuguang_lf.png",
+            "resourceUri": "light_material/lut/zhuguang_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "夏日",
+            "displayNameEn": "Summer Time",
+            "icon": "beauty_panel/panel_icon/lut_icon/xiari_lf.png",
+            "resourceUri": "light_material/lut/xiari_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        },
+        {
+            "displayName": "阳光",
+            "displayNameEn": "Sun Light",
+            "icon": "beauty_panel/panel_icon/lut_icon/yangguang_lf.png",
+            "resourceUri": "light_material/lut/yangguang_lf.png",
+            "sdkParam": {
+                "effectValue": 60
+            }
+        }
+    ]
+}

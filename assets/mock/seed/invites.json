@@ -1,0 +1,17 @@
+{
+  "inv-1": {
+    "id": "inv-1",
+    "organizationId": "org-somsri",
+    "organizationName": "สมศรี ใจดี",
+    "status": "ORGANIZATION_INVITE_STATUS_PENDING",
+    "invitedByName": "สมศรี ใจดี",
+    "createdAt": "2026-10-28T03:00:00Z",
+    "code": "k7Qm2xWp9a",
+    "expiresAt": "2026-11-04T03:00:00Z",
+    "shop": {
+      "shopId": "65a1f0c2e4b0a1b2c3d4e600",
+      "shopName": "บ้านผลไม้สมศรี",
+      "role": "ORGANIZATION_ROLE_STAFF"
+    }
+  }
+}

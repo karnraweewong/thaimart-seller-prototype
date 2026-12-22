@@ -1,0 +1,178 @@
+{
+  "65a1f0c2e4b0a1b2c3d4e600": {
+    "grossMerchandiseValue": "1985",
+    "netSales": "1886.75",
+    "totalOrders": 6,
+    "totalPaidOrders": 5,
+    "totalSoldItems": 9,
+    "previousGmv": [
+      {
+        "date": "2026-10-20T00:00:00Z",
+        "grossMerchandiseValue": "3250",
+        "totalPaidOrders": 9
+      },
+      {
+        "date": "2026-10-21T00:00:00Z",
+        "grossMerchandiseValue": "2890",
+        "totalPaidOrders": 7
+      },
+      {
+        "date": "2026-10-22T00:00:00Z",
+        "grossMerchandiseValue": "4120",
+        "totalPaidOrders": 11
+      },
+      {
+        "date": "2026-10-23T00:00:00Z",
+        "grossMerchandiseValue": "3675",
+        "totalPaidOrders": 10
+      },
+      {
+        "date": "2026-10-24T00:00:00Z",
+        "grossMerchandiseValue": "5210",
+        "totalPaidOrders": 14
+      },
+      {
+        "date": "2026-10-25T00:00:00Z",
+        "grossMerchandiseValue": "4480",
+        "totalPaidOrders": 12
+      },
+      {
+        "date": "2026-10-26T00:00:00Z",
+        "grossMerchandiseValue": "1985",
+        "totalPaidOrders": 5
+      }
+    ]
+  },
+  "65a1f0c2e4b0a1b2c3d4e800": {
+    "grossMerchandiseValue": "595.5",
+    "netSales": "566.025",
+    "totalOrders": 2,
+    "totalPaidOrders": 2,
+    "totalSoldItems": 3,
+    "previousGmv": [
+      {
+        "date": "2026-10-20T00:00:00Z",
+        "grossMerchandiseValue": "975",
+        "totalPaidOrders": 3
+      },
+      {
+        "date": "2026-10-21T00:00:00Z",
+        "grossMerchandiseValue": "867",
+        "totalPaidOrders": 2
+      },
+      {
+        "date": "2026-10-22T00:00:00Z",
+        "grossMerchandiseValue": "1236",
+        "totalPaidOrders": 3
+      },
+      {
+        "date": "2026-10-23T00:00:00Z",
+        "grossMerchandiseValue": "1102",
+        "totalPaidOrders": 3
+      },
+      {
+        "date": "2026-10-24T00:00:00Z",
+        "grossMerchandiseValue": "1563",
+        "totalPaidOrders": 4
+      },
+      {
+        "date": "2026-10-25T00:00:00Z",
+        "grossMerchandiseValue": "1344",
+        "totalPaidOrders": 4
+      },
+      {
+        "date": "2026-10-26T00:00:00Z",
+        "grossMerchandiseValue": "596",
+        "totalPaidOrders": 2
+      }
+    ]
+  },
+  "65a1f0c2e4b0a1b2c3d4e700": {
+    "grossMerchandiseValue": "992.5",
+    "netSales": "943.375",
+    "totalOrders": 3,
+    "totalPaidOrders": 2,
+    "totalSoldItems": 4,
+    "previousGmv": [
+      {
+        "date": "2026-10-20T00:00:00Z",
+        "grossMerchandiseValue": "1625",
+        "totalPaidOrders": 4
+      },
+      {
+        "date": "2026-10-21T00:00:00Z",
+        "grossMerchandiseValue": "1445",
+        "totalPaidOrders": 4
+      },
+      {
+        "date": "2026-10-22T00:00:00Z",
+        "grossMerchandiseValue": "2060",
+        "totalPaidOrders": 6
+      },
+      {
+        "date": "2026-10-23T00:00:00Z",
+        "grossMerchandiseValue": "1838",
+        "totalPaidOrders": 5
+      },
+      {
+        "date": "2026-10-24T00:00:00Z",
+        "grossMerchandiseValue": "2605",
+        "totalPaidOrders": 7
+      },
+      {
+        "date": "2026-10-25T00:00:00Z",
+        "grossMerchandiseValue": "2240",
+        "totalPaidOrders": 6
+      },
+      {
+        "date": "2026-10-26T00:00:00Z",
+        "grossMerchandiseValue": "992",
+        "totalPaidOrders": 2
+      }
+    ]
+  },
+  "65a1f0c2e4b0a1b2c3d4e900": {
+    "grossMerchandiseValue": "397",
+    "netSales": "377.35",
+    "totalOrders": 1,
+    "totalPaidOrders": 1,
+    "totalSoldItems": 2,
+    "previousGmv": [
+      {
+        "date": "2026-10-20T00:00:00Z",
+        "grossMerchandiseValue": "650",
+        "totalPaidOrders": 2
+      },
+      {
+        "date": "2026-10-21T00:00:00Z",
+        "grossMerchandiseValue": "578",
+        "totalPaidOrders": 1
+      },
+      {
+        "date": "2026-10-22T00:00:00Z",
+        "grossMerchandiseValue": "824",
+        "totalPaidOrders": 2
+      },
+      {
+        "date": "2026-10-23T00:00:00Z",
+        "grossMerchandiseValue": "735",
+        "totalPaidOrders": 2
+      },
+      {
+        "date": "2026-10-24T00:00:00Z",
+        "grossMerchandiseValue": "1042",
+        "totalPaidOrders": 3
+      },
+      {
+        "date": "2026-10-25T00:00:00Z",
+        "grossMerchandiseValue": "896",
+        "totalPaidOrders": 2
+      },
+      {
+        "date": "2026-10-26T00:00:00Z",
+        "grossMerchandiseValue": "397",
+        "totalPaidOrders": 1
+      }
+    ]
+  }
+}

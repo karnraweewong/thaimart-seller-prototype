@@ -1,0 +1,852 @@
+{
+  "65a1f0c2e4b0a1b2c3d4e600/65a1f0c2e4b0a1b2c3d41001": {
+    "id": "65a1f0c2e4b0a1b2c3d41001",
+    "name": "ทุเรียนหมอนทอง จันทบุรี 1 ลูก",
+    "sku": "DUR-001",
+    "description": "<p>ทุเรียนหมอนทอง จันทบุรี 1 ลูก สดจากสวน คัดทุกลูก ส่งไว</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a001",
+        "url": "https://images.unsplash.com/photo-1562486683-67d4d5886f99?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "890",
+    "maxPrice": "890",
+    "stockedQuantity": 25,
+    "reservedQuantity": 0,
+    "soldQuantity": 12,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b001",
+        "sku": "DUR-001",
+        "price": "890",
+        "stockedQuantity": 25,
+        "soldQuantity": 12,
+        "weight": 1000
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c002",
+        "name": "ผักและผลไม้",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C002"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c003",
+        "name": "ผลไม้สด",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C003"
+      }
+    ],
+    "createdAt": "2026-09-02T03:00:00Z",
+    "updatedAt": "2026-10-02T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e600/65a1f0c2e4b0a1b2c3d41002": {
+    "id": "65a1f0c2e4b0a1b2c3d41002",
+    "name": "มังคุดคัดเกรด 1 กก.",
+    "sku": "MAN-001",
+    "description": "<p>มังคุดคัดเกรด 1 กก. สดจากสวน คัดทุกลูก ส่งไว</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a002",
+        "url": "https://images.unsplash.com/photo-1627998398537-0cbff2cee742?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "120",
+    "maxPrice": "120",
+    "stockedQuantity": 80,
+    "reservedQuantity": 0,
+    "soldQuantity": 40,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b002",
+        "sku": "MAN-001",
+        "price": "120",
+        "stockedQuantity": 80,
+        "soldQuantity": 40,
+        "weight": 1000
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c002",
+        "name": "ผักและผลไม้",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C002"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c003",
+        "name": "ผลไม้สด",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C003"
+      }
+    ],
+    "createdAt": "2026-09-03T03:00:00Z",
+    "updatedAt": "2026-10-03T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e600/65a1f0c2e4b0a1b2c3d41003": {
+    "id": "65a1f0c2e4b0a1b2c3d41003",
+    "name": "เงาะโรงเรียน 2 กก.",
+    "sku": "RAM-001",
+    "description": "<p>เงาะโรงเรียน 2 กก. สดจากสวน คัดทุกลูก ส่งไว</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a003",
+        "url": "https://images.unsplash.com/photo-1704079617783-3a65c68b5d8f?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "150",
+    "maxPrice": "150",
+    "stockedQuantity": 60,
+    "reservedQuantity": 0,
+    "soldQuantity": 33,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b003",
+        "sku": "RAM-001",
+        "price": "150",
+        "stockedQuantity": 60,
+        "soldQuantity": 33,
+        "weight": 1000
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c002",
+        "name": "ผักและผลไม้",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C002"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c003",
+        "name": "ผลไม้สด",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C003"
+      }
+    ],
+    "createdAt": "2026-09-04T03:00:00Z",
+    "updatedAt": "2026-10-04T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e600/65a1f0c2e4b0a1b2c3d41004": {
+    "id": "65a1f0c2e4b0a1b2c3d41004",
+    "name": "ลำไยอบแห้ง 500 ก.",
+    "sku": "LON-001",
+    "description": "<p>ลำไยอบแห้ง 500 ก. สดจากสวน คัดทุกลูก ส่งไว</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a004",
+        "url": "https://images.unsplash.com/photo-1597975371283-5461cdf69d5e?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "180",
+    "maxPrice": "180",
+    "stockedQuantity": 45,
+    "reservedQuantity": 0,
+    "soldQuantity": 21,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b004",
+        "sku": "LON-001",
+        "price": "180",
+        "stockedQuantity": 45,
+        "soldQuantity": 21,
+        "weight": 1000
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c002",
+        "name": "ผักและผลไม้",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C002"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c003",
+        "name": "ผลไม้สด",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C003"
+      }
+    ],
+    "createdAt": "2026-09-05T03:00:00Z",
+    "updatedAt": "2026-10-05T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e600/65a1f0c2e4b0a1b2c3d41005": {
+    "id": "65a1f0c2e4b0a1b2c3d41005",
+    "name": "มะม่วงน้ำดอกไม้ 1 กก.",
+    "sku": "MAN-002",
+    "description": "<p>มะม่วงน้ำดอกไม้ 1 กก. สดจากสวน คัดทุกลูก ส่งไว</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a005",
+        "url": "https://images.unsplash.com/photo-1553279768-865429fa0078?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "95",
+    "maxPrice": "95",
+    "stockedQuantity": 100,
+    "reservedQuantity": 0,
+    "soldQuantity": 58,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b005",
+        "sku": "MAN-002",
+        "price": "95",
+        "stockedQuantity": 100,
+        "soldQuantity": 58,
+        "weight": 1000
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c002",
+        "name": "ผักและผลไม้",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C002"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c003",
+        "name": "ผลไม้สด",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C003"
+      }
+    ],
+    "createdAt": "2026-09-06T03:00:00Z",
+    "updatedAt": "2026-10-06T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e600/65a1f0c2e4b0a1b2c3d41006": {
+    "id": "65a1f0c2e4b0a1b2c3d41006",
+    "name": "สับปะรดภูแล 3 ลูก",
+    "sku": "PIN-001",
+    "description": "<p>สับปะรดภูแล 3 ลูก สดจากสวน คัดทุกลูก ส่งไว</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a006",
+        "url": "https://images.unsplash.com/photo-1589820296156-2454bb8a6ad1?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "99",
+    "maxPrice": "99",
+    "stockedQuantity": 70,
+    "reservedQuantity": 0,
+    "soldQuantity": 19,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b006",
+        "sku": "PIN-001",
+        "price": "99",
+        "stockedQuantity": 70,
+        "soldQuantity": 19,
+        "weight": 1000
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c002",
+        "name": "ผักและผลไม้",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C002"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c003",
+        "name": "ผลไม้สด",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C003"
+      }
+    ],
+    "createdAt": "2026-09-07T03:00:00Z",
+    "updatedAt": "2026-10-07T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e600/65a1f0c2e4b0a1b2c3d41007": {
+    "id": "65a1f0c2e4b0a1b2c3d41007",
+    "name": "กล้วยหอมทอง 1 หวี",
+    "sku": "BAN-001",
+    "description": "<p>กล้วยหอมทอง 1 หวี สดจากสวน คัดทุกลูก ส่งไว</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a007",
+        "url": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "65",
+    "maxPrice": "65",
+    "stockedQuantity": 90,
+    "reservedQuantity": 0,
+    "soldQuantity": 64,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b007",
+        "sku": "BAN-001",
+        "price": "65",
+        "stockedQuantity": 90,
+        "soldQuantity": 64,
+        "weight": 1000
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c002",
+        "name": "ผักและผลไม้",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C002"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c003",
+        "name": "ผลไม้สด",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C003"
+      }
+    ],
+    "createdAt": "2026-09-08T03:00:00Z",
+    "updatedAt": "2026-10-08T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e600/65a1f0c2e4b0a1b2c3d41008": {
+    "id": "65a1f0c2e4b0a1b2c3d41008",
+    "name": "ส้มโอทับทิมสยาม 1 ลูก",
+    "sku": "POM-001",
+    "description": "<p>ส้มโอทับทิมสยาม 1 ลูก สดจากสวน คัดทุกลูก ส่งไว</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a008",
+        "url": "https://images.unsplash.com/photo-1591287083773-9a52ba8184a4?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "220",
+    "maxPrice": "220",
+    "stockedQuantity": 30,
+    "reservedQuantity": 0,
+    "soldQuantity": 8,
+    "status": "PRODUCT_STATUS_ARCHIVED",
+    "variants": [
+      {
+        "id": "00000000000000000000b008",
+        "sku": "POM-001",
+        "price": "220",
+        "stockedQuantity": 30,
+        "soldQuantity": 8,
+        "weight": 1000
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c002",
+        "name": "ผักและผลไม้",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C002"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c003",
+        "name": "ผลไม้สด",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C003"
+      }
+    ],
+    "createdAt": "2026-09-09T03:00:00Z",
+    "updatedAt": "2026-10-09T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e800/65a1f0c2e4b0a1b2c3d41801": {
+    "id": "65a1f0c2e4b0a1b2c3d41801",
+    "name": "กระถางเซรามิกเคลือบ 6 นิ้ว",
+    "sku": "POT-001",
+    "description": "<p>กระถางเซรามิกเคลือบ 6 นิ้ว จากสวนต้นไม้ใบเขียว</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a801",
+        "url": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "159",
+    "maxPrice": "159",
+    "stockedQuantity": 50,
+    "reservedQuantity": 0,
+    "soldQuantity": 28,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b801",
+        "sku": "POT-001",
+        "price": "159",
+        "stockedQuantity": 50,
+        "soldQuantity": 28,
+        "weight": 500
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c00f",
+        "name": "บ้านและของใช้",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C015"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c010",
+        "name": "ของตกแต่งบ้าน",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C016"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c012",
+        "name": "เซรามิก",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C018"
+      }
+    ],
+    "createdAt": "2026-09-11T03:00:00Z",
+    "updatedAt": "2026-10-11T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e800/65a1f0c2e4b0a1b2c3d41802": {
+    "id": "65a1f0c2e4b0a1b2c3d41802",
+    "name": "ตะกร้าจักสานใส่กระถาง",
+    "sku": "BSK-001",
+    "description": "<p>ตะกร้าจักสานใส่กระถาง จากสวนต้นไม้ใบเขียว</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a802",
+        "url": "https://images.unsplash.com/photo-1616961002389-504228edfcb7?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "220",
+    "maxPrice": "220",
+    "stockedQuantity": 50,
+    "reservedQuantity": 0,
+    "soldQuantity": 11,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b802",
+        "sku": "BSK-001",
+        "price": "220",
+        "stockedQuantity": 50,
+        "soldQuantity": 11,
+        "weight": 500
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c00f",
+        "name": "บ้านและของใช้",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C015"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c010",
+        "name": "ของตกแต่งบ้าน",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C016"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c011",
+        "name": "งานจักสาน",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C017"
+      }
+    ],
+    "createdAt": "2026-09-12T03:00:00Z",
+    "updatedAt": "2026-10-12T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e800/65a1f0c2e4b0a1b2c3d41803": {
+    "id": "65a1f0c2e4b0a1b2c3d41803",
+    "name": "ชุดกระถางมินิ 3 ใบ",
+    "sku": "POT-002",
+    "description": "<p>ชุดกระถางมินิ 3 ใบ จากสวนต้นไม้ใบเขียว</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a803",
+        "url": "https://images.unsplash.com/photo-1463320898484-cdee8141c787?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "299",
+    "maxPrice": "299",
+    "stockedQuantity": 50,
+    "reservedQuantity": 0,
+    "soldQuantity": 6,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b803",
+        "sku": "POT-002",
+        "price": "299",
+        "stockedQuantity": 50,
+        "soldQuantity": 6,
+        "weight": 500
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c00f",
+        "name": "บ้านและของใช้",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C015"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c010",
+        "name": "ของตกแต่งบ้าน",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C016"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c012",
+        "name": "เซรามิก",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C018"
+      }
+    ],
+    "createdAt": "2026-09-13T03:00:00Z",
+    "updatedAt": "2026-10-13T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e700/65a1f0c2e4b0a1b2c3d41701": {
+    "id": "65a1f0c2e4b0a1b2c3d41701",
+    "name": "ขนมชั้นใบเตย 1 กล่อง",
+    "sku": "KCH-001",
+    "description": "<p>ขนมชั้นใบเตย 1 กล่อง จากร้านขนมบ้านป้าแดง</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a701",
+        "url": "https://images.unsplash.com/photo-1624000961428-eeece184988b?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "60",
+    "maxPrice": "60",
+    "stockedQuantity": 50,
+    "reservedQuantity": 0,
+    "soldQuantity": 45,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b701",
+        "sku": "KCH-001",
+        "price": "60",
+        "stockedQuantity": 50,
+        "soldQuantity": 45,
+        "weight": 500
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c005",
+        "name": "ขนมและของว่าง",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C005"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c006",
+        "name": "ขนมไทย",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C006"
+      }
+    ],
+    "createdAt": "2026-09-11T03:00:00Z",
+    "updatedAt": "2026-10-11T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e700/65a1f0c2e4b0a1b2c3d41702": {
+    "id": "65a1f0c2e4b0a1b2c3d41702",
+    "name": "ทองม้วนกรอบ 200 ก.",
+    "sku": "TMW-001",
+    "description": "<p>ทองม้วนกรอบ 200 ก. จากร้านขนมบ้านป้าแดง</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a702",
+        "url": "https://images.unsplash.com/photo-1792354818310-15eb47213193?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "85",
+    "maxPrice": "85",
+    "stockedQuantity": 50,
+    "reservedQuantity": 0,
+    "soldQuantity": 37,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b702",
+        "sku": "TMW-001",
+        "price": "85",
+        "stockedQuantity": 50,
+        "soldQuantity": 37,
+        "weight": 500
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c005",
+        "name": "ขนมและของว่าง",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C005"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c006",
+        "name": "ขนมไทย",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C006"
+      }
+    ],
+    "createdAt": "2026-09-12T03:00:00Z",
+    "updatedAt": "2026-10-12T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e700/65a1f0c2e4b0a1b2c3d41703": {
+    "id": "65a1f0c2e4b0a1b2c3d41703",
+    "name": "กล้วยฉาบหวาน 250 ก.",
+    "sku": "KCB-001",
+    "description": "<p>กล้วยฉาบหวาน 250 ก. จากร้านขนมบ้านป้าแดง</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a703",
+        "url": "https://images.unsplash.com/photo-1762884601729-0eeeafbdfb8a?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "55",
+    "maxPrice": "55",
+    "stockedQuantity": 50,
+    "reservedQuantity": 0,
+    "soldQuantity": 22,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b703",
+        "sku": "KCB-001",
+        "price": "55",
+        "stockedQuantity": 50,
+        "soldQuantity": 22,
+        "weight": 500
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c005",
+        "name": "ขนมและของว่าง",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C005"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c007",
+        "name": "ขนมขบเคี้ยว",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C007"
+      }
+    ],
+    "createdAt": "2026-09-13T03:00:00Z",
+    "updatedAt": "2026-10-13T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e900/65a1f0c2e4b0a1b2c3d41901": {
+    "id": "65a1f0c2e4b0a1b2c3d41901",
+    "name": "น้ำพริกเผาสูตรคุณต้อม 200 ก.",
+    "sku": "NPP-001",
+    "description": "<p>น้ำพริกเผาสูตรคุณต้อม 200 ก. จากครัวคุณต้อม</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a901",
+        "url": "https://images.unsplash.com/photo-1692302756206-3dd7506cb8f0?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "89",
+    "maxPrice": "89",
+    "stockedQuantity": 50,
+    "reservedQuantity": 0,
+    "soldQuantity": 31,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b901",
+        "sku": "NPP-001",
+        "price": "89",
+        "stockedQuantity": 50,
+        "soldQuantity": 31,
+        "weight": 500
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c005",
+        "name": "ขนมและของว่าง",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C005"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c007",
+        "name": "ขนมขบเคี้ยว",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C007"
+      }
+    ],
+    "createdAt": "2026-09-11T03:00:00Z",
+    "updatedAt": "2026-10-11T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e900/65a1f0c2e4b0a1b2c3d41902": {
+    "id": "65a1f0c2e4b0a1b2c3d41902",
+    "name": "หมูแผ่นกรอบ 150 ก.",
+    "sku": "MPK-001",
+    "description": "<p>หมูแผ่นกรอบ 150 ก. จากครัวคุณต้อม</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a902",
+        "url": "https://images.unsplash.com/photo-1652209695374-7a91c243f12f?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "120",
+    "maxPrice": "120",
+    "stockedQuantity": 50,
+    "reservedQuantity": 0,
+    "soldQuantity": 18,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b902",
+        "sku": "MPK-001",
+        "price": "120",
+        "stockedQuantity": 50,
+        "soldQuantity": 18,
+        "weight": 500
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c005",
+        "name": "ขนมและของว่าง",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C005"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c007",
+        "name": "ขนมขบเคี้ยว",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C007"
+      }
+    ],
+    "createdAt": "2026-09-12T03:00:00Z",
+    "updatedAt": "2026-10-12T03:00:00Z"
+  },
+  "65a1f0c2e4b0a1b2c3d4e900/65a1f0c2e4b0a1b2c3d41903": {
+    "id": "65a1f0c2e4b0a1b2c3d41903",
+    "name": "มะม่วงกวน 300 ก.",
+    "sku": "MMK-001",
+    "description": "<p>มะม่วงกวน 300 ก. จากครัวคุณต้อม</p>",
+    "images": [
+      {
+        "id": "00000000000000000000a903",
+        "url": "https://images.unsplash.com/photo-1788096787098-593d9c5b7242?w=800&q=80&fit=crop"
+      }
+    ],
+    "minPrice": "75",
+    "maxPrice": "75",
+    "stockedQuantity": 50,
+    "reservedQuantity": 0,
+    "soldQuantity": 9,
+    "status": "PRODUCT_STATUS_PUBLISHED",
+    "variants": [
+      {
+        "id": "00000000000000000000b903",
+        "sku": "MMK-001",
+        "price": "75",
+        "stockedQuantity": 50,
+        "soldQuantity": 9,
+        "weight": 500
+      }
+    ],
+    "categoryPath": [
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c001",
+        "name": "อาหารและเครื่องดื่ม",
+        "level": "CATEGORY_LEVEL_ONE",
+        "code": "C001"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c002",
+        "name": "ผักและผลไม้",
+        "level": "CATEGORY_LEVEL_TWO",
+        "code": "C002"
+      },
+      {
+        "id": "65a1f0c2e4b0a1b2c3d4c004",
+        "name": "ผลไม้แปรรูป",
+        "level": "CATEGORY_LEVEL_THREE",
+        "code": "C004"
+      }
+    ],
+    "createdAt": "2026-09-13T03:00:00Z",
+    "updatedAt": "2026-10-13T03:00:00Z"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "auroras-potion": {
+    "displayName": "Aurora’s Potion",
+    "username": "store.aurora.potion",
+    "categories": [
+      "งานทำมือ",
+      "ของขวัญ"
+    ],
+    "bio": "น้ำหอมและสกินแคร์ทำมือ",
+    "imageUrl": "assets/mock/assets/shop-auroras-potion.jpg",
+    "coverUrl": "",
+    "followerCount": 3204,
+    "followingCount": 12,
+    "pastBuyerCount": 1540
+  },
+  "phak-cham-kham-hom": {
+    "displayName": "ผักฉ่ำ คำหอม",
+    "username": "store.phakcham",
+    "categories": [
+      "อาหารสุขภาพ"
+    ],
+    "bio": "ผักออร์แกนิกจากสวน ส่งทุกเช้า",
+    "imageUrl": "",
+    "coverUrl": "",
+    "followerCount": 812,
+    "followingCount": 30,
+    "pastBuyerCount": 640
+  },
+  "diamond-grains": {
+    "displayName": "Diamond Grains",
+    "username": "store.diamond.grains",
+    "categories": [
+      "อาหารแปรรูปและของแห้ง"
+    ],
+    "bio": "ข้าวหอมมะลิและธัญพืชคัดเกรด ส่งตรงจากโรงสีในสุรินทร์",
+    "imageUrl": "",
+    "coverUrl": "assets/mock/assets/social-cover-diamond-grains.jpg",
+    "followerCount": 0,
+    "followingCount": 0
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "status": { "code": 0, "description": "" },
+  "data": {
+    "orderNo": "THM2606070002",
+    "status": "ORDER_STATUS_PREPARING",
+    "payment": {
+      "transactionId": "txn-001",
+      "paymentRef": "PAY-REF-001",
+      "paidAt": "2026-06-07T01:42:00Z",
+      "paymentMethod": "บัตรเครดิต"
+    },
+    "shop": { "id": "shop-sandbox-1", "name": "ร้านตัวอย่าง Sandbox", "image": "" },
+    "products": [
+      {
+        "id": "prod-1001",
+        "variantId": "v2",
+        "image": "",
+        "name": "เสื้อยืดคอตตอน 100% ทรง Oversize สีดำ",
+        "qty": "2",
+        "price": "290.00",
+        "attributes": [
+          { "key": "สี", "value": "ดำ" },
+          { "key": "ไซซ์", "value": "L" }
+        ]
+      },
+      {
+        "id": "prod-1002",
+        "variantId": "",
+        "image": "",
+        "name": "กระเป๋าผ้าแคนวาส ลายมินิมอล",
+        "qty": "1",
+        "price": "670.00",
+        "attributes": []
+      }
+    ],
+    "address": {
+      "name": "ลูกค้า B",
+      "phone": "0891234567",
+      "address": "12/3 หมู่บ้านตัวอย่าง",
+      "province": "กรุงเทพมหานคร",
+      "district": "บางรัก",
+      "subDistrict": "สีลม",
+      "zipCode": "10500"
+    },
+    "fulfillment": {
+      "fulfillmentId": "ful-1",
+      "name": "Flash Express",
+      "providerId": "mock-provider-1",
+      "shippingCost": "40.00",
+      "trackingNumber": "FL123456789TH",
+      "trackingUrl": "https://example.com/track",
+      "profileUrl": "",
+      "packageLabelUrl": "https://example.com/label.pdf",
+      "labelMediaId": "label-1",
+      "fulfillmentStatus": [
+        { "status": "FULFILLMENT_STATUS_PENDING", "updatedAt": "2026-06-07T02:00:00Z" }
+      ]
+    },
+    "customer": { "username": "ลูกค้า B", "providers": [] },
+    "totalItemPrice": "1250.00",
+    "totalShippingPrice": "40.00",
+    "totalPrice": "1290.00",
+    "discount": { "shop": "0.00", "thaimart": "0.00" },
+    "createdTime": "2026-06-07T01:40:00Z"
+  }
+}

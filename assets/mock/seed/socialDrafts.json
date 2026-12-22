@@ -1,0 +1,45 @@
+{
+  "draft-1": {
+    "shopId": "diamond-grains",
+    "text": "@night ข้าวหอมมะลิล็อตใหม่มาแล้ว หอมนุ่มกว่าเดิม #ข้าวใหม่",
+    "media": [],
+    "audience": "everyone",
+    "savedAt": "2026-11-25T09:10:00Z"
+  },
+  "draft-2": {
+    "shopId": "diamond-grains",
+    "text": "สั่งข้าวครบ 5 กก. ส่งฟรีทั่วประเทศ ถึงสิ้นเดือนนี้เท่านั้น",
+    "backgroundId": "blobs",
+    "media": [],
+    "audience": "everyone",
+    "savedAt": "2026-11-24T04:30:00Z"
+  },
+  "draft-3": {
+    "shopId": "diamond-grains",
+    "text": "เก็บเกี่ยวรอบแรกของปี",
+    "media": [
+      {
+        "url": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=800&h=1000&q=80&fit=crop",
+        "aspectRatio": 0.8
+      }
+    ],
+    "ratio": 0.8,
+    "audience": "everyone",
+    "savedAt": "2026-11-23T02:00:00Z"
+  },
+  "draft-4": {
+    "shopId": "diamond-grains",
+    "reel": true,
+    "text": "วิธีหุงข้าวกล้องให้นุ่ม #ทริคหุงข้าว",
+    "media": [
+      {
+        "url": "https://images.unsplash.com/photo-1591287083773-9a52ba8184a4?w=800&h=1422&q=80&fit=crop",
+        "aspectRatio": 0.5626,
+        "video": true,
+        "seconds": 42
+      }
+    ],
+    "audience": "everyone",
+    "savedAt": "2026-11-22T11:45:00Z"
+  }
+}

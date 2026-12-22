@@ -1,0 +1,374 @@
+{
+  "65a1f0c2e4b0a1b2c3d4e600": {
+    "id": "65a1f0c2e4b0a1b2c3d4e600",
+    "name": "บ้านผลไม้สมศรี",
+    "slug": "baan-ponlamai-somsri",
+    "description": "ผลไม้สดจากสวนจันทบุรี ส่งตรงถึงบ้าน",
+    "imageUrl": "assets/mock/assets/product-1.png",
+    "status": "SHOP_STATUS_APPROVED",
+    "shopNo": "TM000123",
+    "shopNumber": "123",
+    "documentStatus": "SHOP_DOCUMENT_STATUS_CLEARED",
+    "isVerified": true,
+    "publishedProductCount": 8,
+    "unpublishedProductCount": 0,
+    "createdAt": "2026-01-15T03:00:00Z",
+    "updatedAt": "2026-10-01T03:00:00Z",
+    "commonInformation": {
+      "name": "บ้านผลไม้สมศรี",
+      "description": "ผลไม้สดจากสวนจันทบุรี ส่งตรงถึงบ้าน",
+      "image": {
+        "id": "65a1f0c2e4b0a1b2c3d4e601",
+        "url": "assets/mock/assets/product-1.png"
+      },
+      "category": "SHOP_CATEGORY_PROCESSED_AND_DRIED_FOOD",
+      "estimateProductQuantity": 50
+    },
+    "businessInformation": {
+      "type": "BUSINESS_TYPE_INDIVIDUAL",
+      "individual": {
+        "firstName": "สมศรี",
+        "lastName": "ใจดี",
+        "idCardNumber": "1229900012345",
+        "dateOfBirth": "1985-04-12T00:00:00Z",
+        "address": {
+          "address": "88/8 ม.4 ถ.สุขุมวิท",
+          "province": "จันทบุรี",
+          "district": "เมืองจันทบุรี",
+          "subDistrict": "ท่าช้าง",
+          "postalCode": "22000",
+          "contactNumber": "081-555-1234",
+          "firstName": "สมศรี",
+          "lastName": "ใจดี"
+        },
+        "phoneNumber": "081-555-1234"
+      },
+      "isTaxInvoiceRegistered": false
+    },
+    "contactInformation": {
+      "email": "somsri.fruits@example.com",
+      "phoneNumber": "081-555-1234",
+      "address": {
+        "address": "88/8 ม.4 ถ.สุขุมวิท",
+        "province": "จันทบุรี",
+        "district": "เมืองจันทบุรี",
+        "subDistrict": "ท่าช้าง",
+        "postalCode": "22000",
+        "contactNumber": "081-555-1234",
+        "firstName": "สมศรี",
+        "lastName": "ใจดี"
+      },
+      "lineId": "somsri.fruits"
+    },
+    "fulfillment": {
+      "isSameAddress": true,
+      "shippingAddress": {
+        "address": "88/8 ม.4 ถ.สุขุมวิท",
+        "province": "จันทบุรี",
+        "district": "เมืองจันทบุรี",
+        "subDistrict": "ท่าช้าง",
+        "postalCode": "22000",
+        "contactNumber": "081-555-1234",
+        "firstName": "สมศรี",
+        "lastName": "ใจดี"
+      },
+      "returnAddress": {
+        "address": "88/8 ม.4 ถ.สุขุมวิท",
+        "province": "จันทบุรี",
+        "district": "เมืองจันทบุรี",
+        "subDistrict": "ท่าช้าง",
+        "postalCode": "22000",
+        "contactNumber": "081-555-1234",
+        "firstName": "สมศรี",
+        "lastName": "ใจดี"
+      },
+      "providers": [
+        {
+          "id": "65a1f0c2e4b0a1b2c3d4f001",
+          "name": "Flash Express",
+          "isDefault": true,
+          "defaultDeliveryMethod": "DELIVERY_METHOD_DROP_OFF"
+        }
+      ]
+    }
+  },
+  "65a1f0c2e4b0a1b2c3d4e700": {
+    "id": "65a1f0c2e4b0a1b2c3d4e700",
+    "name": "ร้านขนมบ้านป้าแดง",
+    "slug": "baan-pa-daeng",
+    "description": "ร้านขนมบ้านป้าแดง ร้านตัวอย่างในโปรโตไทป์",
+    "imageUrl": "assets/mock/assets/product-4.png",
+    "status": "SHOP_STATUS_APPROVED",
+    "shopNo": "TM000456",
+    "shopNumber": "456",
+    "documentStatus": "SHOP_DOCUMENT_STATUS_CLEARED",
+    "isVerified": true,
+    "publishedProductCount": 8,
+    "unpublishedProductCount": 0,
+    "createdAt": "2026-01-15T03:00:00Z",
+    "updatedAt": "2026-10-01T03:00:00Z",
+    "commonInformation": {
+      "name": "ร้านขนมบ้านป้าแดง",
+      "description": "ร้านขนมบ้านป้าแดง ร้านตัวอย่างในโปรโตไทป์",
+      "image": {
+        "id": "65a1f0c2e4b0a1b2c3d4e7001",
+        "url": "assets/mock/assets/product-4.png"
+      },
+      "category": "SHOP_CATEGORY_PROCESSED_AND_DRIED_FOOD",
+      "estimateProductQuantity": 50
+    },
+    "businessInformation": {
+      "type": "BUSINESS_TYPE_INDIVIDUAL",
+      "individual": {
+        "firstName": "แดง",
+        "lastName": "ใจงาม",
+        "idCardNumber": "3101700098765",
+        "dateOfBirth": "1985-04-12T00:00:00Z",
+        "address": {
+          "address": "88/8 ม.4 ถ.สุขุมวิท",
+          "province": "จันทบุรี",
+          "district": "เมืองจันทบุรี",
+          "subDistrict": "ท่าช้าง",
+          "postalCode": "22000",
+          "contactNumber": "081-555-1234",
+          "firstName": "สมศรี",
+          "lastName": "ใจดี"
+        },
+        "phoneNumber": "0821234567"
+      },
+      "isTaxInvoiceRegistered": false
+    },
+    "contactInformation": {
+      "email": "somsri.fruits@example.com",
+      "phoneNumber": "081-555-1234",
+      "address": {
+        "address": "88/8 ม.4 ถ.สุขุมวิท",
+        "province": "จันทบุรี",
+        "district": "เมืองจันทบุรี",
+        "subDistrict": "ท่าช้าง",
+        "postalCode": "22000",
+        "contactNumber": "081-555-1234",
+        "firstName": "สมศรี",
+        "lastName": "ใจดี"
+      },
+      "lineId": "somsri.fruits"
+    },
+    "fulfillment": {
+      "isSameAddress": true,
+      "shippingAddress": {
+        "address": "88/8 ม.4 ถ.สุขุมวิท",
+        "province": "จันทบุรี",
+        "district": "เมืองจันทบุรี",
+        "subDistrict": "ท่าช้าง",
+        "postalCode": "22000",
+        "contactNumber": "081-555-1234",
+        "firstName": "สมศรี",
+        "lastName": "ใจดี"
+      },
+      "returnAddress": {
+        "address": "88/8 ม.4 ถ.สุขุมวิท",
+        "province": "จันทบุรี",
+        "district": "เมืองจันทบุรี",
+        "subDistrict": "ท่าช้าง",
+        "postalCode": "22000",
+        "contactNumber": "081-555-1234",
+        "firstName": "สมศรี",
+        "lastName": "ใจดี"
+      },
+      "providers": [
+        {
+          "id": "65a1f0c2e4b0a1b2c3d4f001",
+          "name": "Flash Express",
+          "isDefault": true,
+          "defaultDeliveryMethod": "DELIVERY_METHOD_DROP_OFF"
+        }
+      ]
+    }
+  },
+  "65a1f0c2e4b0a1b2c3d4e800": {
+    "id": "65a1f0c2e4b0a1b2c3d4e800",
+    "name": "สวนต้นไม้ใบเขียว",
+    "slug": "suan-bai-khiao",
+    "description": "สวนต้นไม้ใบเขียว ร้านตัวอย่างในโปรโตไทป์",
+    "imageUrl": "assets/mock/assets/product-7.png",
+    "status": "SHOP_STATUS_APPROVED",
+    "shopNo": "TM000789",
+    "shopNumber": "789",
+    "documentStatus": "SHOP_DOCUMENT_STATUS_CLEARED",
+    "isVerified": true,
+    "publishedProductCount": 8,
+    "unpublishedProductCount": 0,
+    "createdAt": "2026-01-15T03:00:00Z",
+    "updatedAt": "2026-10-01T03:00:00Z",
+    "commonInformation": {
+      "name": "สวนต้นไม้ใบเขียว",
+      "description": "สวนต้นไม้ใบเขียว ร้านตัวอย่างในโปรโตไทป์",
+      "image": {
+        "id": "65a1f0c2e4b0a1b2c3d4e8001",
+        "url": "assets/mock/assets/product-7.png"
+      },
+      "category": "SHOP_CATEGORY_PROCESSED_AND_DRIED_FOOD",
+      "estimateProductQuantity": 50
+    },
+    "businessInformation": {
+      "type": "BUSINESS_TYPE_INDIVIDUAL",
+      "individual": {
+        "firstName": "สมศรี",
+        "lastName": "ใจดี",
+        "idCardNumber": "1229900012345",
+        "dateOfBirth": "1985-04-12T00:00:00Z",
+        "address": {
+          "address": "88/8 ม.4 ถ.สุขุมวิท",
+          "province": "จันทบุรี",
+          "district": "เมืองจันทบุรี",
+          "subDistrict": "ท่าช้าง",
+          "postalCode": "22000",
+          "contactNumber": "081-555-1234",
+          "firstName": "สมศรี",
+          "lastName": "ใจดี"
+        },
+        "phoneNumber": "081-555-1234"
+      },
+      "isTaxInvoiceRegistered": false
+    },
+    "contactInformation": {
+      "email": "somsri.fruits@example.com",
+      "phoneNumber": "081-555-1234",
+      "address": {
+        "address": "88/8 ม.4 ถ.สุขุมวิท",
+        "province": "จันทบุรี",
+        "district": "เมืองจันทบุรี",
+        "subDistrict": "ท่าช้าง",
+        "postalCode": "22000",
+        "contactNumber": "081-555-1234",
+        "firstName": "สมศรี",
+        "lastName": "ใจดี"
+      },
+      "lineId": "somsri.fruits"
+    },
+    "fulfillment": {
+      "isSameAddress": true,
+      "shippingAddress": {
+        "address": "88/8 ม.4 ถ.สุขุมวิท",
+        "province": "จันทบุรี",
+        "district": "เมืองจันทบุรี",
+        "subDistrict": "ท่าช้าง",
+        "postalCode": "22000",
+        "contactNumber": "081-555-1234",
+        "firstName": "สมศรี",
+        "lastName": "ใจดี"
+      },
+      "returnAddress": {
+        "address": "88/8 ม.4 ถ.สุขุมวิท",
+        "province": "จันทบุรี",
+        "district": "เมืองจันทบุรี",
+        "subDistrict": "ท่าช้าง",
+        "postalCode": "22000",
+        "contactNumber": "081-555-1234",
+        "firstName": "สมศรี",
+        "lastName": "ใจดี"
+      },
+      "providers": [
+        {
+          "id": "65a1f0c2e4b0a1b2c3d4f001",
+          "name": "Flash Express",
+          "isDefault": true,
+          "defaultDeliveryMethod": "DELIVERY_METHOD_DROP_OFF"
+        }
+      ]
+    }
+  },
+  "65a1f0c2e4b0a1b2c3d4e900": {
+    "id": "65a1f0c2e4b0a1b2c3d4e900",
+    "name": "ครัวคุณต้อม",
+    "slug": "krua-khun-tom",
+    "description": "อาหารพร้อมทาน กับข้าวบ้าน ๆ ส่งตรงจากครัว",
+    "imageUrl": "assets/mock/assets/product-4.png",
+    "status": "SHOP_STATUS_APPROVED",
+    "shopNo": "TM000901",
+    "shopNumber": "901",
+    "documentStatus": "SHOP_DOCUMENT_STATUS_CLEARED",
+    "isVerified": true,
+    "publishedProductCount": 8,
+    "unpublishedProductCount": 0,
+    "createdAt": "2026-01-15T03:00:00Z",
+    "updatedAt": "2026-10-01T03:00:00Z",
+    "commonInformation": {
+      "name": "ครัวคุณต้อม",
+      "description": "อาหารพร้อมทาน กับข้าวบ้าน ๆ ส่งตรงจากครัว",
+      "image": {
+        "id": "65a1f0c2e4b0a1b2c3d4e7001",
+        "url": "assets/mock/assets/product-4.png"
+      },
+      "category": "SHOP_CATEGORY_PROCESSED_AND_DRIED_FOOD",
+      "estimateProductQuantity": 50
+    },
+    "businessInformation": {
+      "type": "BUSINESS_TYPE_INDIVIDUAL",
+      "individual": {
+        "firstName": "ต้อม",
+        "lastName": "ครัวดี",
+        "idCardNumber": "3101700011223",
+        "dateOfBirth": "1985-04-12T00:00:00Z",
+        "address": {
+          "address": "88/8 ม.4 ถ.สุขุมวิท",
+          "province": "จันทบุรี",
+          "district": "เมืองจันทบุรี",
+          "subDistrict": "ท่าช้าง",
+          "postalCode": "22000",
+          "contactNumber": "081-555-1234",
+          "firstName": "สมศรี",
+          "lastName": "ใจดี"
+        },
+        "phoneNumber": "0834445555"
+      },
+      "isTaxInvoiceRegistered": false
+    },
+    "contactInformation": {
+      "email": "somsri.fruits@example.com",
+      "phoneNumber": "081-555-1234",
+      "address": {
+        "address": "88/8 ม.4 ถ.สุขุมวิท",
+        "province": "จันทบุรี",
+        "district": "เมืองจันทบุรี",
+        "subDistrict": "ท่าช้าง",
+        "postalCode": "22000",
+        "contactNumber": "081-555-1234",
+        "firstName": "สมศรี",
+        "lastName": "ใจดี"
+      },
+      "lineId": "somsri.fruits"
+    },
+    "fulfillment": {
+      "isSameAddress": true,
+      "shippingAddress": {
+        "address": "88/8 ม.4 ถ.สุขุมวิท",
+        "province": "จันทบุรี",
+        "district": "เมืองจันทบุรี",
+        "subDistrict": "ท่าช้าง",
+        "postalCode": "22000",
+        "contactNumber": "081-555-1234",
+        "firstName": "สมศรี",
+        "lastName": "ใจดี"
+      },
+      "returnAddress": {
+        "address": "88/8 ม.4 ถ.สุขุมวิท",
+        "province": "จันทบุรี",
+        "district": "เมืองจันทบุรี",
+        "subDistrict": "ท่าช้าง",
+        "postalCode": "22000",
+        "contactNumber": "081-555-1234",
+        "firstName": "สมศรี",
+        "lastName": "ใจดี"
+      },
+      "providers": [
+        {
+          "id": "65a1f0c2e4b0a1b2c3d4f001",
+          "name": "Flash Express",
+          "isDefault": true,
+          "defaultDeliveryMethod": "DELIVERY_METHOD_DROP_OFF"
+        }
+      ]
+    }
+  }
+}

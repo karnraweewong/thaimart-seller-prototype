@@ -1,0 +1,71 @@
+{
+  "c-01": {
+    "postId": "post-4",
+    "authorName": "ปิยะนุช แก้วมณี",
+    "text": "หอมจริงค่ะ หุงแล้วนุ่มมาก",
+    "minutesAgo": 1800,
+    "likeCount": 5
+  },
+  "c-02": {
+    "postId": "post-4",
+    "authorName": "ชยพล สายสุวรรณ",
+    "text": "ถุง 5 กก. ยังมีของไหมครับ",
+    "minutesAgo": 720,
+    "likeCount": 1
+  },
+  "c-03": {
+    "postId": "post-4",
+    "authorName": "กมลวรรณ ศรีสุข",
+    "text": "ข้าวหอมมากค่ะ สั่งรอบสองแล้ว 😊",
+    "minutesAgo": 18,
+    "likeCount": 2
+  },
+  "c-04": {
+    "postId": "post-1",
+    "authorName": "สุภาวดี มีสุข",
+    "text": "มะม่วงหวานมาก ลูกใหญ่ด้วย",
+    "minutesAgo": 2400,
+    "likeCount": 3
+  },
+  "c-05": {
+    "postId": "post-1",
+    "authorName": "Krit Wongsa",
+    "text": "ส่งกรุงเทพกี่วันถึงครับ",
+    "minutesAgo": 2160,
+    "likeCount": 0
+  },
+  "c-06": {
+    "postId": "post-7",
+    "mine": true,
+    "text": "ขอบคุณที่อุดหนุนนะคะ ส่งให้แล้ววันนี้ค่ะ",
+    "createdAt": "2026-11-24T10:00:00Z"
+  },
+  "c-07": {
+    "postId": "post-7",
+    "authorName": "ณัฐธิดา บุญมา",
+    "text": "ขอบคุณค่ะ เดี๋ยวสั่งเพิ่มอีก 2 ถุงเลย",
+    "minutesAgo": 40,
+    "likeCount": 1
+  },
+  "c-08": {
+    "postId": "post-6",
+    "authorName": "อรอุมา พรหมวงศ์",
+    "text": "บรรยากาศดีมากเลยค่ะ",
+    "minutesAgo": 1200,
+    "likeCount": 8
+  },
+  "c-09": {
+    "postId": "post-9",
+    "authorName": "ภูริ ชัยมงคล",
+    "text": "ลองตามแล้ว นุ่มจริง 👍",
+    "minutesAgo": 480,
+    "likeCount": 4
+  },
+  "c-10": {
+    "postId": "post-2",
+    "authorName": "วรเมธ ทองคำ",
+    "text": "มังคุดลูกสวยมาก",
+    "minutesAgo": 3000,
+    "likeCount": 2
+  }
+}

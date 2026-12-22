@@ -1,0 +1,30 @@
+{
+  "diamond-grains": {
+    "story": [
+      {
+        "text": "เริ่มจากโรงสีเล็ก ๆ ของครอบครัวที่สุรินทร์ เราปลูกข้าวหอมมะลิเองบนนาของบ้านมาสามรุ่น"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1627276272431-e36f8554da46?w=800&q=80&fit=crop"
+      },
+      {
+        "text": "หลังเกี่ยว เราตากข้าวบนลานให้แห้งพอดี แล้วสีใหม่ทุกสัปดาห์ ข้าวจึงหอมนุ่มเหมือนกินที่บ้านนา"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1660491230127-159670395d39?w=800&q=80&fit=crop"
+      },
+      {
+        "text": "คัดทุกกระสอบก่อนส่ง ส่งตรงถึงบ้านโดยไม่ผ่านพ่อค้าคนกลาง"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1465176728568-7da7e336b1e9?w=800&q=80&fit=crop"
+      }
+    ],
+    "openingHours": "จันทร์–เสาร์ 08:00–18:00 · ตอบแชทภายใน 1 ชั่วโมง",
+    "phone": "0924935429",
+    "lineId": "@diamondgrains",
+    "facebook": "Diamond Grains ข้าวหอมมะลิสุรินทร์",
+    "instagram": "diamond.grains",
+    "website": "diamondgrains.co.th"
+  }
+}

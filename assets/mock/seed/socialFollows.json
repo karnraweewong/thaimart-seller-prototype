@@ -1,0 +1,110 @@
+{
+  "diamond-grains": {
+    "followers": [
+      {
+        "name": "สมใจ ใจดี",
+        "username": "somjai.j",
+        "imageUrl": ""
+      },
+      {
+        "name": "กมลวรรณ ศรีสุข",
+        "username": "kamonwan.s",
+        "imageUrl": ""
+      },
+      {
+        "name": "Aurora’s Potion",
+        "username": "store.aurora.potion",
+        "imageUrl": "assets/mock/assets/shop-auroras-potion.jpg",
+        "isShop": true
+      },
+      {
+        "name": "ธนพล รุ่งเรือง",
+        "username": "thanapon.r",
+        "imageUrl": ""
+      },
+      {
+        "name": "ปิยะนุช แก้วมณี",
+        "username": "piyanuch.k",
+        "imageUrl": ""
+      },
+      {
+        "name": "วรเมธ ทองคำ",
+        "username": "woramet.t",
+        "imageUrl": ""
+      },
+      {
+        "name": "ผักฉ่ำ คำหอม",
+        "username": "store.phakcham",
+        "imageUrl": "",
+        "isShop": true
+      },
+      {
+        "name": "ณัฐธิดา บุญมา",
+        "username": "nattida.b",
+        "imageUrl": ""
+      },
+      {
+        "name": "ชยพล สายสุวรรณ",
+        "username": "chayapon.s",
+        "imageUrl": ""
+      },
+      {
+        "name": "อรอุมา พรหมวงศ์",
+        "username": "onuma.p",
+        "imageUrl": ""
+      },
+      {
+        "name": "ภูริ ชัยมงคล",
+        "username": "phuri.c",
+        "imageUrl": ""
+      },
+      {
+        "name": "สุภาวดี มีสุข",
+        "username": "supawadee.m",
+        "imageUrl": ""
+      },
+      {
+        "name": "Krit Wongsa",
+        "username": "krit.w",
+        "imageUrl": ""
+      },
+      {
+        "name": "แม่บ้านใจดี",
+        "username": "maeban.jaidee",
+        "imageUrl": ""
+      }
+    ],
+    "following": [
+      {
+        "name": "Aurora’s Potion",
+        "username": "store.aurora.potion",
+        "imageUrl": "assets/mock/assets/shop-auroras-potion.jpg",
+        "isShop": true
+      },
+      {
+        "name": "ผักฉ่ำ คำหอม",
+        "username": "store.phakcham",
+        "imageUrl": "",
+        "isShop": true
+      },
+      {
+        "name": "ไร่ข้าวลุงสม",
+        "username": "store.raikhao.lungsom",
+        "imageUrl": "",
+        "isShop": true
+      },
+      {
+        "name": "กระสอบผ้าดี",
+        "username": "store.krasob.phadee",
+        "imageUrl": "",
+        "isShop": true
+      },
+      {
+        "name": "น้ำพริกแม่มาลี",
+        "username": "store.namprik.maemalee",
+        "imageUrl": "",
+        "isShop": true
+      }
+    ]
+  }
+}

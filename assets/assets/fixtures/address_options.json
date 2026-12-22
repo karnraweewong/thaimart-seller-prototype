@@ -1,0 +1,52 @@
+{
+  "provinces": [
+    {
+      "name": "กรุงเทพมหานคร",
+      "districts": [
+        {
+          "name": "เขตพระนคร",
+          "subDistricts": [
+            { "name": "พระบรมมหาราชวัง", "postalCodes": ["10200"] },
+            { "name": "วังบูรพาภิรมย์", "postalCodes": ["10200"] },
+            { "name": "ชนะสงคราม", "postalCodes": ["10200"] }
+          ]
+        },
+        {
+          "name": "เขตบางรัก",
+          "subDistricts": [
+            { "name": "สีลม", "postalCodes": ["10500"] },
+            { "name": "สุริยวงศ์", "postalCodes": ["10500"] },
+            { "name": "มหาพฤฒาราม", "postalCodes": ["10500"] }
+          ]
+        },
+        {
+          "name": "เขตจตุจักร",
+          "subDistricts": [
+            { "name": "จตุจักร", "postalCodes": ["10900"] },
+            { "name": "ลาดยาว", "postalCodes": ["10900"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "เชียงใหม่",
+      "districts": [
+        {
+          "name": "เมืองเชียงใหม่",
+          "subDistricts": [
+            { "name": "ศรีภูมิ", "postalCodes": ["50200"] },
+            { "name": "ช้างเผือก", "postalCodes": ["50300", "50200"] },
+            { "name": "สุเทพ", "postalCodes": ["50200"] }
+          ]
+        },
+        {
+          "name": "สันทราย",
+          "subDistricts": [
+            { "name": "สันทรายน้อย", "postalCodes": ["50210"] },
+            { "name": "หนองหาร", "postalCodes": ["50290"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "org-somsri/65a1f0c2e4b0a1b2c3d4e5f6": {
+    "userId": "65a1f0c2e4b0a1b2c3d4e5f6",
+    "displayName": "สมศรี ใจดี",
+    "phone": "0812345678",
+    "shops": [
+      {
+        "shopId": "65a1f0c2e4b0a1b2c3d4e600",
+        "shopName": "บ้านผลไม้สมศรี",
+        "role": "ORGANIZATION_ROLE_OWNER"
+      },
+      {
+        "shopId": "65a1f0c2e4b0a1b2c3d4e800",
+        "shopName": "สวนต้นไม้ใบเขียว",
+        "role": "ORGANIZATION_ROLE_OWNER"
+      }
+    ],
+    "joinedAt": "2026-01-15T03:00:00Z",
+    "lastActiveAt": "2026-10-29T03:00:00Z"
+  },
+  "org-somsri/u-wichai": {
+    "userId": "u-wichai",
+    "displayName": "วิชัย รักงาน",
+    "phone": "0891112222",
+    "shops": [
+      {
+        "shopId": "65a1f0c2e4b0a1b2c3d4e600",
+        "shopName": "บ้านผลไม้สมศรี",
+        "role": "ORGANIZATION_ROLE_SHOP_MANAGER"
+      },
+      {
+        "shopId": "65a1f0c2e4b0a1b2c3d4e800",
+        "shopName": "สวนต้นไม้ใบเขียว",
+        "role": "ORGANIZATION_ROLE_STAFF"
+      }
+    ],
+    "joinedAt": "2026-03-02T03:00:00Z",
+    "lastActiveAt": "2026-10-29T02:10:00Z"
+  },
+  "org-somsri/u-manee": {
+    "userId": "u-manee",
+    "displayName": "มานี มีสุข",
+    "phone": "0863334444",
+    "shops": [
+      {
+        "shopId": "65a1f0c2e4b0a1b2c3d4e600",
+        "shopName": "บ้านผลไม้สมศรี",
+        "role": "ORGANIZATION_ROLE_STAFF"
+      }
+    ],
+    "joinedAt": "2026-05-10T03:00:00Z",
+    "lastActiveAt": "2026-10-28T09:30:00Z"
+  },
+  "org-somsri/u-piti": {
+    "userId": "u-piti",
+    "displayName": "ปิติ ขยันดี",
+    "phone": "0875556666",
+    "shops": [
+      {
+        "shopId": "65a1f0c2e4b0a1b2c3d4e800",
+        "shopName": "สวนต้นไม้ใบเขียว",
+        "role": "ORGANIZATION_ROLE_SHOP_MANAGER"
+      }
+    ],
+    "joinedAt": "2026-08-21T03:00:00Z",
+    "lastActiveAt": "2026-10-22T04:00:00Z"
+  },
+  "org-daeng/u-daeng": {
+    "userId": "u-daeng",
+    "displayName": "แดง ใจงาม",
+    "phone": "0821234567",
+    "shops": [
+      {
+        "shopId": "65a1f0c2e4b0a1b2c3d4e700",
+        "shopName": "ร้านขนมบ้านป้าแดง",
+        "role": "ORGANIZATION_ROLE_OWNER"
+      }
+    ],
+    "joinedAt": "2025-11-01T03:00:00Z",
+    "lastActiveAt": "2026-10-29T01:00:00Z"
+  },
+  "org-daeng/65a1f0c2e4b0a1b2c3d4e5f6": {
+    "userId": "65a1f0c2e4b0a1b2c3d4e5f6",
+    "displayName": "สมศรี ใจดี",
+    "phone": "0812345678",
+    "shops": [
+      {
+        "shopId": "65a1f0c2e4b0a1b2c3d4e700",
+        "shopName": "ร้านขนมบ้านป้าแดง",
+        "role": "ORGANIZATION_ROLE_SHOP_MANAGER"
+      }
+    ],
+    "joinedAt": "2026-06-01T03:00:00Z",
+    "lastActiveAt": "2026-10-29T03:00:00Z"
+  },
+  "org-tom/u-tom": {
+    "userId": "u-tom",
+    "displayName": "ต้อม ครัวดี",
+    "phone": "0834445555",
+    "shops": [
+      {
+        "shopId": "65a1f0c2e4b0a1b2c3d4e900",
+        "shopName": "ครัวคุณต้อม",
+        "role": "ORGANIZATION_ROLE_OWNER"
+      }
+    ],
+    "joinedAt": "2025-12-01T03:00:00Z",
+    "lastActiveAt": "2026-10-27T06:00:00Z"
+  }
+}

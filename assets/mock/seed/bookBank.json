@@ -1,0 +1,13 @@
+{
+  "65a1f0c2e4b0a1b2c3d4e600": {
+    "id": "65a1f0c2e4b0a1b2c3d47101",
+    "shopId": "65a1f0c2e4b0a1b2c3d4e600",
+    "name": "สมศรี ใจดี",
+    "bankCode": "004",
+    "branchCode": "0123",
+    "accountNumber": "1234567890",
+    "status": "BOOK_BANK_STATUS_VERIFIED",
+    "createdAt": "2026-09-01T03:00:00Z",
+    "updatedAt": "2026-09-02T05:00:00Z"
+  }
+}
